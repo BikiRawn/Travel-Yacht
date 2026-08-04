@@ -1,0 +1,6 @@
+{
+  "name": "Travel Yacht Banner",
+  "description": "Minimalist black and white Travel Yacht travel web banner with DM Sans typography and precise reference layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

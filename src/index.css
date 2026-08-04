@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  body {
+    background-color: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .bg-radial-vignette {
+    background: radial-gradient(circle at center, transparent 0%, rgba(10, 10, 10, 0.85) 100%);
+  }
+}
+
+/* Custom vertical text writing mode */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
