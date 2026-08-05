@@ -184,7 +184,7 @@ export const DestinationCard: React.FC<{
 };
 
 export const DestinationShowcase: React.FC<DestinationShowcaseProps> = ({
-  eyebrow = 'SECTION 2 — DESTINATIONS',
+  eyebrow = 'DESTINATIONS',
   title = 'Where Will the Horizon Take You?',
   description = 'From secluded tropical islands to iconic coastal cities, every destination is selected for its beauty, exclusivity, and unforgettable atmosphere.',
   cards = DEFAULT_CARDS,
@@ -208,7 +208,7 @@ export const DestinationShowcase: React.FC<DestinationShowcaseProps> = ({
             transition={{ duration: 0.6, ease: 'easeOut' }}
             className="lg:col-span-5 flex flex-col justify-center py-4 lg:pr-4"
           >
-            <span className="text-xs font-medium uppercase tracking-widest text-neutral-400 mb-3">
+            <span className="text-xs font-bold tracking-[0.35em] text-white/70 uppercase block mb-6">
               {eyebrow}
             </span>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-6">

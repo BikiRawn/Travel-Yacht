@@ -240,7 +240,7 @@ interface LuxuryShowcaseProps {
 }
 
 export const LuxuryShowcase: React.FC<LuxuryShowcaseProps> = ({
-  sectionBadge = 'SECTION 4 — LIFE ONBOARD',
+  sectionBadge = 'LIFE ONBOARD',
   title = 'Luxury Lives in Every Detail',
   description = "Every space aboard is designed for comfort, privacy, and elegance. Whether you're enjoying a sunset dinner on the deck, relaxing in a private suite, or watching the stars from the bow, every moment feels exceptional.",
   items = DEFAULT_AMENITIES,
@@ -318,7 +318,7 @@ export const LuxuryShowcase: React.FC<LuxuryShowcaseProps> = ({
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-8">
           <div className="lg:col-span-5 flex flex-col justify-center pr-0 lg:pr-6 py-2">
             <div className="mb-4">
-              <span className="text-[11px] font-mono font-medium tracking-[0.2em] text-slate-400 uppercase">
+              <span className="text-xs font-bold tracking-[0.35em] text-white/70 uppercase block">
                 {sectionBadge}
               </span>
             </div>

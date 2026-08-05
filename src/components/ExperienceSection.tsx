@@ -51,7 +51,7 @@ export const ExperienceSection: React.FC = () => {
               viewport={{ once: true }}
               className="text-xs font-bold tracking-[0.35em] text-white/70 uppercase block"
             >
-              SECTION 1 — The Experience
+              The Experience
             </motion.span>
             
             <motion.h2

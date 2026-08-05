@@ -21,7 +21,7 @@ export const FinalDestinationSection: React.FC<FinalDestinationSectionProps> = (
             viewport={{ once: true }}
             className="text-xs font-bold tracking-[0.4em] text-white/70 uppercase mb-4 block"
           >
-            SECTION 5 — Final Destination
+            Final Destination
           </motion.span>
 
           <motion.h2

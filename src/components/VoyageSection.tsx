@@ -208,7 +208,7 @@ function ImageWithLoader({
 }
 
 export const VoyageShowcase: React.FC<VoyageShowcaseProps> = ({
-  sectionTag = 'SECTION 3 — THE VOYAGE',
+  sectionTag = 'THE VOYAGE',
   title = 'Every Mile Tells a Story',
   description = 'As the shoreline fades behind you, the ocean reveals moments impossible to plan—golden horizons, endless blue waters, playful dolphins, and nights illuminated by the sea itself. Every voyage unfolds naturally, creating memories that stay long after the journey ends.',
   backgroundImageUrl = DEFAULT_BACKGROUND_IMAGE,
@@ -267,7 +267,7 @@ export const VoyageShowcase: React.FC<VoyageShowcaseProps> = ({
                 transition={{ duration: 0.5 }}
                 className="mb-6"
               >
-                <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/4 border border-white/10 backdrop-blur-md text-[11px] font-semibold tracking-[0.25em] text-slate-300 uppercase">
+                <div className="text-xs font-bold tracking-[0.35em] text-white/70 uppercase block">
                   <span>{sectionTag}</span>
                 </div>
               </motion.div>
