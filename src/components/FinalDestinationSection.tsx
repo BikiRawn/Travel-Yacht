@@ -98,11 +98,14 @@ export const FinalDestinationSection: React.FC<FinalDestinationSectionProps> = (
         <footer className="mt-20 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
           <div className="flex items-center gap-3">
             <svg
-              viewBox="0 0 38 18"
-              className="w-6 h-4 text-white fill-none stroke-current stroke-[2.5]"
-            >
-              <path d="M2 16 L10 5 L18 16 L26 3 L36 16" />
-              <path d="M12 9 L15 13" />
+              viewBox="0 0 42 22"
+              className="w-8 h-5 text-white fill-none stroke-current stroke-[2.3]"
+              strokeLinecap="round"
+              strokeLinejoin="round">
+              <path d="M2 4 H20" />
+              <path d="M11 4 V18" />
+              <path d="M11 10 H26" />
+              <path d="M26 4 L36 10 L26 16" />
             </svg>
             <span className="font-bold text-sm tracking-[0.2em] text-white">TRAVEL YACHT</span>
           </div>
