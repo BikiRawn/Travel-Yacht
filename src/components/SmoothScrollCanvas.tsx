@@ -11,14 +11,20 @@ for (let i = 1; i <= TOTAL_FRAMES; i++) {
 
 interface SmoothScrollCanvasProps {
   className?: string;
+  onLoaded?: () => void;
 }
 
-export const SmoothScrollCanvas: React.FC<SmoothScrollCanvasProps> = ({ className = '' }) => {
+export const SmoothScrollCanvas: React.FC<SmoothScrollCanvasProps> = ({ className = '', onLoaded }) => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const imagesRef = useRef<HTMLImageElement[]>([]);
   const currentFrameIndexRef = useRef<number>(0);
+  const onLoadedRef = useRef(onLoaded);
   const [loadedCount, setLoadedCount] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
+
+  useEffect(() => {
+    onLoadedRef.current = onLoaded;
+  }, [onLoaded]);
 
   // Preload all 300 frames into memory
   useEffect(() => {
@@ -37,6 +43,7 @@ export const SmoothScrollCanvas: React.FC<SmoothScrollCanvasProps> = ({ classNam
         if (count === TOTAL_FRAMES) {
           imagesRef.current = images;
           setIsLoaded(true);
+          onLoadedRef.current?.();
         }
       };
       img.onerror = () => {
@@ -135,14 +142,6 @@ export const SmoothScrollCanvas: React.FC<SmoothScrollCanvasProps> = ({ classNam
 
   return (
     <div className={`fixed inset-0 w-full h-full pointer-events-none z-0 ${className}`}>
-      {!isLoaded && (
-        <div className="absolute inset-0 bg-black flex flex-col items-center justify-center text-white z-50 pointer-events-auto">
-          <div className="w-16 h-16 border-4 border-white/20 border-t-white rounded-full animate-spin mb-4" />
-          <p className="tracking-widest text-xs uppercase text-zinc-400 font-medium">
-            Loading Experience... {Math.round((loadedCount / TOTAL_FRAMES) * 100)}%
-          </p>
-        </div>
-      )}
       <canvas ref={canvasRef} className="w-full h-full block" />
       <div className="absolute inset-0 bg-linear-to-b from-black/30 via-transparent to-black/70 pointer-events-none" />
     </div>

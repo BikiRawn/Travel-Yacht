@@ -16,6 +16,7 @@ export default function App() {
   const [config, setConfig] = useState<BannerConfig>(initialBannerConfig);
   const [slides, setSlides] = useState<BannerSlide[]>(defaultSlides);
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
+  const [isScrollCanvasLoaded, setIsScrollCanvasLoaded] = useState(false);
 
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isExporting, setIsExporting] = useState(false);
@@ -84,7 +85,18 @@ export default function App() {
   return (
     <div className="min-h-screen bg-black text-white relative font-['DM_Sans',sans-serif] selection:bg-white selection:text-black">
       {/* Background Smooth Scroll Animation */}
-      <SmoothScrollCanvas />
+      <SmoothScrollCanvas onLoaded={() => setIsScrollCanvasLoaded(true)} />
+
+      {!isScrollCanvasLoaded && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black text-white pointer-events-auto">
+          <div className="flex flex-col items-center gap-4 px-6 text-center">
+            <div className="h-16 w-16 rounded-full border-4 border-white/15 border-t-white animate-spin" />
+            <p className="text-[11px] uppercase tracking-[0.35em] text-zinc-400 font-medium">
+              Loading
+            </p>
+          </div>
+        </div>
+      )}
 
       {/* Foreground Content Layout */}
       <div className="relative z-10 w-full">
