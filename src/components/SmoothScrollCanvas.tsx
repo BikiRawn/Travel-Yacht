@@ -6,7 +6,7 @@ const TOTAL_FRAMES = 300;
 const framePaths: string[] = [];
 for (let i = 1; i <= TOTAL_FRAMES; i++) {
   const frameNum = String(i).padStart(3, '0');
-  framePaths.push(`/yachtclip/ezgif-frame-${frameNum}.png`);
+  framePaths.push(`/yachtclip/ezgif-frame-${frameNum}.webp`);
 }
 
 interface SmoothScrollCanvasProps {
